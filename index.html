@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aurora Events — Weddings & Event Planning</title>
+  <meta name="description" content="Aurora Events is a modern weddings & events planning business. We design unforgettable ceremonies, receptions, and celebrations."/>
+  <link rel="icon" href="icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-mark">AE</span>
+        <span class="brand-text">Aurora Events</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-sm">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <picture class="hero-bg">
+      <img src="wedding2.png" alt="Elegant wedding decor background">
+    </picture>
+    <div class="container hero-inner">
+      <h1 class="hero-title">We plan <em>unforgettable</em> moments.</h1>
+      <p class="hero-subtitle">Luxury wedding & event planning—from concept to clean-up. You dream it, we create it.</p>
+      <div class="hero-cta">
+        <a href="#services" class="btn">Explore Services</a>
+        <a href="#contact" class="btn btn-ghost">Book a Consultation</a>
+      </div>
+      <div class="trust-badges">
+        <span>Certified Planners</span>
+        <span>Vendor Network</span>
+        <span>End-to-End Service</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section-head">
+        <h2>Our Services</h2>
+        <p>Flexible packages for every celebration and budget.</p>
+      </header>
+
+      <div class="grid cards">
+        <article class="card" data-animate>
+          <img src="wedding1.png" alt="Full service wedding planning" class="card-img">
+          <div class="card-body">
+            <h3>Full Wedding Planning</h3>
+            <p>Concept & design, venue scouting, vendor management, timelines, rehearsal & day-of coordination.</p>
+            <ul class="checklist">
+              <li>Design & Styling</li>
+              <li>Vendor Contracts</li>
+              <li>Budget Management</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card" data-animate>
+          <img src="party2.png" alt="Event coordination" class="card-img">
+          <div class="card-body">
+            <h3>Day-of Coordination</h3>
+            <p>We run the show while you celebrate—logistics, vendor liaison, and guest flow, all stress-free.</p>
+            <ul class="checklist">
+              <li>Run of Show</li>
+              <li>Vendor Liaison</li>
+              <li>Guest Experience</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card" data-animate>
+          <img src="party1.png" alt="Private parties and corporate events" class="card-img">
+          <div class="card-body">
+            <h3>Social & Corporate Events</h3>
+            <p>Birthdays, proposals, showers, dinners, launches—polished planning for any occasion.</p>
+            <ul class="checklist">
+              <li>Theme Concepts</li>
+              <li>Decor & Rentals</li>
+              <li>On-site Team</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Gallery -->
+  <section class="section alt" id="portfolio">
+    <div class="container">
+      <header class="section-head">
+        <h2>Portfolio</h2>
+        <p>Highlights from recent celebrations.</p>
+      </header>
+
+      <div class="masonry" id="gallery">
+        <a href="gallery1.png" class="tile" data-animate><img src="gallery1.png" alt="Gallery image one"></a>
+        <a href="gallery2.png" class="tile" data-animate><img src="gallery2.png" alt="Gallery image two"></a>
+        <a href="gallery3.png" class="tile" data-animate><img src="gallery3.png" alt="Gallery image three"></a>
+        <a href="gallery4.png" class="tile" data-animate><img src="gallery4.png" alt="Gallery image four"></a>
+        <a href="wedding3.png" class="tile" data-animate><img src="wedding3.png" alt="Gallery wedding"></a>
+        <a href="party3.png" class="tile" data-animate><img src="party3.png" alt="Gallery party"></a>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+      <img id="lightboxImg" alt="Expanded gallery image">
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <header class="section-head">
+        <h2>What Clients Say</h2>
+        <p>Real words from happy couples & partners.</p>
+      </header>
+
+      <div class="testimonials" id="testimonialTrack">
+        <figure class="t-card"><blockquote>“From our first call to the last dance, the team handled everything perfectly.”</blockquote><figcaption>— Ama & Kofi</figcaption></figure>
+        <figure class="t-card"><blockquote>“Professional, creative, and calm under pressure. Our corporate gala was a hit.”</blockquote><figcaption>— Mensah Group</figcaption></figure>
+        <figure class="t-card"><blockquote>“They transformed our backyard into a dream venue. We only had to show up and smile.”</blockquote><figcaption>— Lydia & Kwame</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section alt" id="about">
+    <div class="container about">
+      <div class="about-text" data-animate>
+        <h2>About Aurora Events</h2>
+        <p>We’re a full-service wedding & event planning studio based in Accra. With a trusted network of vendors and a passion for detail, we deliver refined designs and seamless experiences.</p>
+        <ul class="checklist">
+          <li>Local & destination planning</li>
+          <li>In-house creative & coordination team</li>
+          <li>Transparent pricing & clear timelines</li>
+        </ul>
+        <div class="stats">
+          <div><strong>7+</strong><span>Years</span></div>
+          <div><strong>200+</strong><span>Events</span></div>
+          <div><strong>50+</strong><span>Vendors</span></div>
+        </div>
+      </div>
+      <div class="about-media" data-animate>
+        <img src="ewg.png" alt="Event design moodboard">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA strip -->
+  <section class="cta-strip">
+    <div class="container cta-inner">
+      <h3>Ready to plan something beautiful?</h3>
+      <a href="#contact" class="btn btn-light">Let’s Talk</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <header class="section-head">
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers to common questions.</p>
+      </header>
+      <div class="faq">
+        <details>
+          <summary>How far in advance should we book?</summary>
+          <p>We recommend 3–6 months for social events and 6–12 months for weddings. Shorter timelines are possible—contact us.</p>
+        </details>
+        <details>
+          <summary>Do you offer vendor packages?</summary>
+          <p>Yes. We curate vendors to fit your style and budget and manage all contracts and logistics.</p>
+        </details>
+        <details>
+          <summary>What’s your pricing like?</summary>
+          <p>Transparent package pricing with add-ons. Request a quote below for a tailored estimate.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section alt" id="contact">
+    <div class="container contact">
+      <div class="contact-info" data-animate>
+        <h2>Get a Quote</h2>
+        <p>Tell us about your event and we’ll get back within 24 hours.</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> hello@auroraevents.co</li>
+          <li><strong>Phone:</strong> +233 55 000 0000</li>
+          <li><strong>Location:</strong> Accra, Ghana</li>
+        </ul>
+        <p class="tiny">/* Update your real contact details above */</p>
+      </div>
+
+      <form class="form" id="contactForm" data-animate>
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your full name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Event Type</span>
+          <select name="type" required>
+            <option value="">Select...</option>
+            <option>Wedding</option>
+            <option>Birthday</option>
+            <option>Corporate</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" placeholder="Tell us about your event"></textarea>
+        </label>
+        <button type="submit" class="btn">Send Request</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><span class="brand-mark">AE</span><span class="brand-text">Aurora Events</span></a>
+      <nav class="footer-nav">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="copyright">© <span id="year"></span> Aurora Events. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
